@@ -3,16 +3,17 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: true,
-  firebaseConfig : {
+  production: false,
+  backendUrl: "http://localhost:5000",
+  firebaseConfig: {
     apiKey: "",
     authDomain: "aspertime-a3b60.firebaseapp.com",
     databaseURL: "https://aspertime-a3b60.firebaseio.com",
     projectId: "aspertime-a3b60",
     storageBucket: "aspertime-a3b60.appspot.com",
     messagingSenderId: "",
-    appId: ""
-  }
+    appId: "",
+  },
 };
 
 /*

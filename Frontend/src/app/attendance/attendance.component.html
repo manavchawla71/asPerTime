@@ -1,23 +1,41 @@
 <body>
   <div class="container-fluid">
-    <div class="row" style="background-image: url('../assets/dashboard-wallpaper.png')">
+    <div
+      class="row"
+      style="background-image: url('../assets/dashboard-wallpaper.png')"
+    >
       <div class="col-sm-6">
         <div class="button-area">
-          <button class="btn btn-success" (click)="onPunchIn()" [disabled]="!PunchInAvailable">
-            Punch In <span class="a" *ngIf="PunchInTimeDisplay">{{ PunchInTime }}</span>
+          <button
+            class="btn btn-success"
+            (click)="onPunchIn()"
+            [disabled]="!PunchInAvailable"
+          >
+            Punch In
+            <span class="a" *ngIf="PunchInTimeDisplay">{{ PunchInTime }}</span>
           </button>
         </div>
       </div>
       <div class="col-sm-6">
         <div class="button-area">
-          <button class="btn btn-success" (click)="onPunchOut()" [disabled]="!PunchOutAvailable">
-            Punch Out <span class="a" *ngIf="PunchOutTimeDisplay">{{PunchOutTime}}</span>
+          <button
+            class="btn btn-success"
+            (click)="onPunchOut()"
+            [disabled]="!PunchOutAvailable"
+          >
+            Punch Out
+            <span class="a" *ngIf="PunchOutTimeDisplay">{{
+              PunchOutTime
+            }}</span>
           </button>
         </div>
       </div>
     </div>
     <div class="row">
-        <div class="col-sm-12" style="padding:0;margin:0;">
+      <div class="col-sm-12" style="padding: 0; margin: 0">
+        <!-- Google Maps integration disabled due to missing API key. Will be added later. -->
+        <!-- Uncomment below and add API key to app.module.ts when needed -->
+        <!-- 
             <agm-map [latitude]="29.2110625" [longitude]="77.0142694" [zoom]="15">
                 <agm-marker  [latitude]="29.211163" [longitude]="77.016320" [iconUrl] ="
                 {
@@ -37,7 +55,22 @@
                 }
                   }"  [animation]="'BOUNCE'"></agm-marker>
                 </agm-map>
+            -->
+        <div
+          style="
+            height: 400px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          "
+        >
+          <p style="color: #999">
+            Maps feature disabled. Add Google Maps API key to enable location
+            tracking.
+          </p>
         </div>
       </div>
+    </div>
   </div>
 </body>
